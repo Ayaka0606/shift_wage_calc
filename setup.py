@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Ayaka Wakida
+# SPDX-License-Identifier: BSD-3-Clause
+
 from setuptools import find_packages, setup
 
 package_name = 'shift_wage_calc'
@@ -13,9 +16,9 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='piyo',
+    maintainer='Ayaka Wakida',
     maintainer_email='s25c1129gd@chibatech.ac.jp',
-    description='TODO: Package description',
+    description='Calculate part-time shift wages',
     license='BSD-3-Clause',
     extras_require={
         'test': [
@@ -24,6 +27,8 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'wage_calculator = shift_wage_calc.wage_calculator:main',
         ],
     },
 )
+
