@@ -3,9 +3,12 @@
 <package format="3">
   <name>shift_wage_calc</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
-  <maintainer email="s25c1129gd@chibatech.ac.jp">piyo</maintainer>
+  <description>Calculate part-time shift wages</description>
+  <maintainer email="s25c1129gd@chibatech.ac.jp">Ayaka Wakida</maintainer>
   <license>BSD-3-Clause</license>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
 
   <test_depend>ament_copyright</test_depend>
   <test_depend>ament_flake8</test_depend>
