@@ -20,13 +20,14 @@
 - ROS 2 Jazzy
 - Python 3.12.3
 
-## インストール
-
+## ダウンロード
+```bash
 $ cd ~/ros2_ws/src
 $ git clone [https://github.com/Ayaka0606/shift_wage_calc.git](https://github.com/Ayaka0606/shift_wage_calc.git)
 $ cd ~/ros2_ws
 $ colcon build --packages-select shift_wage_calc
 $ source install/setup.bash
+```
 
 ## 使い方
 2 つの端末を開いて操作します.
