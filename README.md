@@ -1,4 +1,3 @@
-cat << 'EOF' > ~/ros2_ws/src/shift_wage_calc/README.md
 # shift_wage_calc
 ![test](https://github.com/Ayaka0606/shift_wage_calc/actions/workflows/test.yml/badge.svg)
 
