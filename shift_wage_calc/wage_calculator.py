@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2026 Ayaka Wakita
+# SPDX-FileCopyrightText: 2026 Ayaka Wakida
 # SPDX-License-Identifier: BSD-3-Clause
 
 """ROS 2 node that calculates part-time shift wages including night allowance."""
