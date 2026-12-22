@@ -1,0 +1,38 @@
+name: Test
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    container:
+      image: ros:jazzy-ros-base-noble
+    defaults:
+      run:
+        shell: bash
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          path: ros2_ws/src/shift_wage_calc
+
+      - name: Install dependencies
+        run: |
+          apt-get update
+          rosdep update
+          rosdep install -i --from-path ros2_ws/src --rosdistro jazzy -y
+
+      - name: Build and test
+        run: |
+          source /opt/ros/jazzy/setup.bash
+          cd ros2_ws
+          colcon build --packages-select shift_wage_calc
+          source install/setup.bash
+          colcon test --packages-select shift_wage_calc
+          colcon test-result --verbose
